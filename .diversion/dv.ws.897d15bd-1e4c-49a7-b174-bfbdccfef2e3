@@ -1,0 +1,15 @@
+{
+  "WorkspaceID": "dv.ws.897d15bd-1e4c-49a7-b174-bfbdccfef2e3",
+  "RepoID": "dv.repo.8fe5452c-7bc5-4333-bdee-f9ff1bef07e0",
+  "Path": "C:\\C++_UE5\\Rege",
+  "AccountID": "Google_100966873463313492848",
+  "BranchID": "dv.branch.1",
+  "BranchName": "main",
+  "CommitID": "dv.commit.1",
+  "Paused": false,
+  "ShouldDownload": false,
+  "RepoName": "Regex",
+  "ReadOnly": false,
+  "DigestMethod": "sha1",
+  "OrganizationTier": "UNKNOWN"
+}

@@ -1,0 +1,10 @@
+aaa
+baa
+ababa
+(a*)
+123
+z
+bbb
+a a
+cat
+aaab
